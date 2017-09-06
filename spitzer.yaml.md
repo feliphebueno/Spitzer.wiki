@@ -1,3 +1,4 @@
+```YAML
 path: "/path/to/your/migrations/"
 connections:
   -
@@ -7,3 +8,4 @@ connections:
     password: ""
     driver: "mysql|postgres|sqlite|oracle"
     port: 0
+```
